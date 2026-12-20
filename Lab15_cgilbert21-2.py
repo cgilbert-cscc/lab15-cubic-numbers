@@ -27,3 +27,10 @@ plt.savefig("cubes_5.png")
 
 # Display the plot.
 plt.show()
+
+input_values_5000 = list(range(1, 5001))
+
+cubes_5000 = []
+
+for number in input_values_5000:
+    cubes_5000.append(number ** 3)
