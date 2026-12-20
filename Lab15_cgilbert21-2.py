@@ -34,3 +34,17 @@ cubes_5000 = []
 
 for number in input_values_5000:
     cubes_5000.append(number ** 3)
+
+# Plot the first 5000 cubic numbers.
+plt.plot(input_values_5000, cubes_5000)
+
+# Add a title and axis labels.
+plt.title("First 5000 Cubes")
+plt.xlabel("Value")
+plt.ylabel("Cube of Value")
+
+# Save the plot as a PNG file.
+plt.savefig("cubes_5000.png")
+
+# Display the plot.
+plt.show()
